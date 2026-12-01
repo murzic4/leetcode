@@ -18,7 +18,17 @@ using namespace std;
 class Solution {
 public:
     string removeDuplicates(string s) {
-        // TODO: implement
-        return "";
+        std::vector<char> stack;
+        stack.reserve(s.size());
+
+        for (auto c : s) {
+            if (stack.size() && stack.back() == c) {
+                stack.pop_back();
+            } else {
+                stack.push_back(c);
+            }
+        }
+
+        return std::string(stack.begin(), stack.end());
     }
 };
