@@ -267,7 +267,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 746 | Min Cost Climbing Stairs | Easy | DP | 0746_min_cost_climbing_stairs | — | `stub` |
 | 849 | Maximize Distance to Closest Person | Medium | Array/String | 0849_maximize_distance_to_closest_person | VK | `stub` |
 | 875 | Koko Eating Bananas | Medium | Binary Search | 0875_koko_eating_bananas | Яндекс | `stub` |
-| 876 | Middle of the Linked List | Easy | Linked List | 0876_middle_of_the_linked_list | Yadro | `stub` |
+| 876 | [Middle of the Linked List](top_interview/0876_middle_of_the_linked_list/) | Easy | Linked List | 0876_middle_of_the_linked_list | Yadro | [solved](#) |
 | 896 | Monotonic Array | Easy | Array/String | 0896_monotonic_array | Ozon | `stub` |
 | 909 | Snakes and Ladders | Medium | Graph BFS | 0909_snakes_and_ladders | — | `stub` |
 | 912 | Sort an Array | Medium | Divide & Conquer | 0912_sort_an_array | Yadro | `stub` |
