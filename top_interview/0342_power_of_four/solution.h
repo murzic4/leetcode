@@ -18,7 +18,16 @@ using namespace std;
 class Solution {
 public:
     bool isPowerOfFour(int n) {
-        // TODO: implement
-        return false;
+        if (n < 0) {
+            return false;
+        }
+
+        // n is a power of 2
+        if (n & (n - 1)) {
+            return false;
+        }
+
+        // power of 4 remainder when divided by 3 is 1  
+        return n % 3 == 1;
     }
 };

@@ -243,7 +243,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 309 | Best Time to Buy and Sell Stock with Cooldown | Medium | DP | 0309_best_time_to_buy_and_sell_stock_with_cooldown | — | `stub` |
 | 322 | Coin Change | Medium | DP | 0322_coin_change | Яндекс | `stub` |
 | 338 | Counting Bits | Easy | Bit Manipulation | 0338_counting_bits | — | `stub` |
-| 342 | Power of Four | Easy | Bit Manipulation | 0342_power_of_four | Yadro | `stub` |
+| 342 | [Power of Four](top_interview/0342_power_of_four/) | Easy | Bit Manipulation | 0342_power_of_four | Yadro | [solved](#) |
 | 347 | Top K Frequent Elements | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс | `stub` |
 | 371 | Sum of Two Integers | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | `stub` |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
