@@ -33,6 +33,27 @@ Curated top interview problems (Top Interview 150 / Blind 75) plus the most comm
 - [217. Contains Duplicate](./0217_contains_duplicate/)
 - [219. Contains Duplicate II](./0219_contains_duplicate_ii/)
 
+## Yadro
+
+- [28. Find the Index of the First Occurrence in a String](./0028_find_the_index_of_the_first_occurrence_in_a_string/)
+- [35. Search Insert Position](./0035_search_insert_position/)
+- [50. Pow(x, n)](./0050_pow_x_n/)
+- [67. Add Binary](./0067_add_binary/)
+- [69. Sqrt(x)](./0069_sqrt_x/)
+- [75. Sort Colors](./0075_sort_colors/)
+- [234. Palindrome Linked List](./0234_palindrome_linked_list/)
+- [283. Move Zeroes](./0283_move_zeroes/)
+- [342. Power of Four](./0342_power_of_four/)
+- [371. Sum of Two Integers](./0371_sum_of_two_integers/)
+- [415. Add Strings](./0415_add_strings/)
+- [461. Hamming Distance](./0461_hamming_distance/)
+- [476. Number Complement](./0476_number_complement/)
+- [540. Single Element in a Sorted Array](./0540_single_element_in_a_sorted_array/)
+- [876. Middle of the Linked List](./0876_middle_of_the_linked_list/)
+- [912. Sort an Array](./0912_sort_an_array/)
+- [977. Squares of a Sorted Array](./0977_squares_of_a_sorted_array/)
+- [1047. Remove All Adjacent Duplicates In String](./1047_remove_all_adjacent_duplicates_in_string/)
+
 ## Яндекс
 
 - [1. Two Sum](../0001_two_sum/)
