@@ -249,7 +249,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
 | 392 | Is Subsequence | Easy | Two Pointers | 0392_is_subsequence | — | `stub` |
 | 399 | Evaluate Division | Medium | Graph | 0399_evaluate_division | — | `stub` |
-| 415 | Add Strings | Easy | Array/String | 0415_add_strings | Yadro | `stub` |
+| 415 | [Add Strings](top_interview/0415_add_strings/) | Easy | Array/String | 0415_add_strings | Yadro | [solved](#) |
 | 416 | Partition Equal Subset Sum | Medium | DP | 0416_partition_equal_subset_sum | Яндекс | `stub` |
 | 424 | Longest Repeating Character Replacement | Medium | Sliding Window | 0424_longest_repeating_character_replacement | — | `stub` |
 | 433 | Minimum Genetic Mutation | Medium | Graph BFS | 0433_minimum_genetic_mutation | — | `stub` |
