@@ -18,7 +18,13 @@ using namespace std;
 class Solution {
 public:
     int findComplement(int num) {
-        // TODO: implement
-        return 0;
+        int mask = 0;
+        int temp = num;
+
+        while(temp) {
+            mask = (mask << 1) | 0x1;
+            temp = temp >> 1;
+        }
+        return num ^ mask;
     }
 };
