@@ -147,7 +147,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 63 | Unique Paths II | Medium | DP | 0063_unique_paths_ii | — | `stub` |
 | 64 | Minimum Path Sum | Medium | DP | 0064_minimum_path_sum | Яндекс | `stub` |
 | 67 | [Add Binary](top_interview/0067_add_binary/) | Easy | Array/String | 0067_add_binary | Yadro | [solved](#) |
-| 69 | Sqrt(x) | Easy | Binary Search | 0069_sqrt_x | Yadro | `stub` |
+| 69 | [Sqrt(x)](top_interview/0069_sqrt_x/) | Easy | Binary Search | 0069_sqrt_x | Yadro | [solved](#) |
 | 70 | Climbing Stairs | Easy | DP | 0070_climbing_stairs | Яндекс | `stub` |
 | 71 | Simplify Path | Medium | Stack | 0071_simplify_path | — | `stub` |
 | 72 | Edit Distance | Medium | DP | 0072_edit_distance | Яндекс | `stub` |
@@ -236,7 +236,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 242 | Valid Anagram | Easy | Hashmap | 0242_valid_anagram | Яндекс | `stub` |
 | 268 | Missing Number | Easy | Bit Manipulation | 0268_missing_number | — | `stub` |
 | 274 | H-Index | Medium | Array/String | 0274_h_index | Ozon | `stub` |
-| 283 | Move Zeroes | Easy | Two Pointers | 0283_move_zeroes | Yadro | `stub` |
+| 283 | [Move Zeroes](top_interview/0283_move_zeroes/) | Easy | Two Pointers | 0283_move_zeroes | Yadro | [solved](#) |
 | 289 | Game of Life | Medium | Matrix | 0289_game_of_life | — | `stub` |
 | 290 | Word Pattern | Easy | Hashmap | 0290_word_pattern | — | `stub` |
 | 300 | Longest Increasing Subsequence | Medium | DP | 0300_longest_increasing_subsequence | Яндекс | `stub` |

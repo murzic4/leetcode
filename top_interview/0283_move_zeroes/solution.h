@@ -18,6 +18,17 @@ using namespace std;
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-        // TODO: implement
+        int write_idx = 0;
+
+        for (int read_idx = 0; read_idx < nums.size(); read_idx++) {
+            if (nums[read_idx] != 0) {
+                nums[write_idx] = nums[read_idx];
+                write_idx++;
+            }
+        }
+
+        for (; write_idx <  nums.size(); write_idx++) {
+            nums[write_idx] = 0;
+        }
     }
 };
