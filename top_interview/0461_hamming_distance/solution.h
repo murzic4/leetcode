@@ -18,7 +18,14 @@ using namespace std;
 class Solution {
 public:
     int hammingDistance(int x, int y) {
-        // TODO: implement
-        return 0;
+        int xor_res = x ^ y;
+        int result = 0;
+
+        while (xor_res) {
+            result++;
+            xor_res &= (xor_res - 1);
+        }
+
+        return result;
     }
 };
