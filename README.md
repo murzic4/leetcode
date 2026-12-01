@@ -128,7 +128,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 28 | Find the Index of the First Occurrence in a String | Easy | Array/String | 0028_find_the_index_of_the_first_occurrence_in_a_string | Yadro | `stub` |
 | 30 | Substring with Concatenation of All Words | Hard | Sliding Window | 0030_substring_with_concatenation_of_all_words | — | `stub` |
 | 33 | Search in Rotated Sorted Array | Medium | Binary Search | 0033_search_in_rotated_sorted_array | Яндекс | `stub` |
-| 35 | Search Insert Position | Easy | Binary Search | 0035_search_insert_position | Yadro | `stub` |
+| 35 | [Search Insert Position](top_interview/0035_search_insert_position/) | Easy | Binary Search | 0035_search_insert_position | Yadro | [solved](#) |
 | 36 | Valid Sudoku | Medium | Matrix | 0036_valid_sudoku | Яндекс | `stub` |
 | 39 | Combination Sum | Medium | Backtracking | 0039_combination_sum | Яндекс | `stub` |
 | 46 | Permutations | Medium | Backtracking | 0046_permutations | Яндекс | `stub` |
