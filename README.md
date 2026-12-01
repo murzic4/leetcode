@@ -273,7 +273,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 912 | Sort an Array | Medium | Divide & Conquer | 0912_sort_an_array | Yadro | `stub` |
 | 918 | Maximum Sum Circular Subarray | Medium | Kadane | 0918_maximum_sum_circular_subarray | — | `stub` |
 | 973 | K Closest Points to Origin | Medium | Hashmap | 0973_k_closest_points_to_origin | Яндекс | `stub` |
-| 977 | Squares of a Sorted Array | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro | `stub` |
+| 977 | [Squares of a Sorted Array](top_interview/0977_squares_of_a_sorted_array/) | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro | [solved](#) |
 | 1047 | Remove All Adjacent Duplicates In String | Easy | Stack | 1047_remove_all_adjacent_duplicates_in_string | Yadro | `stub` |
 | 1143 | Longest Common Subsequence | Medium | DP | 1143_longest_common_subsequence | — | `stub` |
 
