@@ -254,8 +254,8 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 424 | Longest Repeating Character Replacement | Medium | Sliding Window | 0424_longest_repeating_character_replacement | — | `stub` |
 | 433 | Minimum Genetic Mutation | Medium | Graph BFS | 0433_minimum_genetic_mutation | — | `stub` |
 | 452 | Minimum Number of Arrows to Burst Balloons | Medium | Intervals | 0452_minimum_number_of_arrows_to_burst_balloons | Яндекс | `stub` |
-| 461 | Hamming Distance | Easy | Bit Manipulation | 0461_hamming_distance | Yadro | `stub` |
-| 476 | Number Complement | Easy | Bit Manipulation | 0476_number_complement | Yadro | `stub` |
+| 461 | [Hamming Distance](top_interview/0461_hamming_distance/) | Easy | Bit Manipulation | 0461_hamming_distance | Yadro | [solved](#) |
+| 476 | [Number Complement](top_interview/0476_number_complement/) | Easy | Bit Manipulation | 0476_number_complement | Yadro | [solved](#) |
 | 513 | Find Bottom Left Tree Value | Medium | Binary Tree BFS | 0513_find_bottom_left_tree_value | — | `stub` |
 | 518 | Coin Change II | Medium | DP | 0518_coin_change_ii | — | `stub` |
 | 530 | Minimum Absolute Difference in BST | Easy | BST | 0530_minimum_absolute_difference_in_bst | — | `stub` |
