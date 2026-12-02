@@ -259,7 +259,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 513 | Find Bottom Left Tree Value | Medium | Binary Tree BFS | 0513_find_bottom_left_tree_value | — | `stub` |
 | 518 | Coin Change II | Medium | DP | 0518_coin_change_ii | — | `stub` |
 | 530 | Minimum Absolute Difference in BST | Easy | BST | 0530_minimum_absolute_difference_in_bst | — | `stub` |
-| 540 | Single Element in a Sorted Array | Medium | Binary Search | 0540_single_element_in_a_sorted_array | Yadro | `stub` |
+| 540 | [Single Element in a Sorted Array](top_interview/0540_single_element_in_a_sorted_array/) | Medium | Binary Search | 0540_single_element_in_a_sorted_array | Yadro | [solved](#) |
 | 567 | Permutation in String | Medium | Sliding Window | 0567_permutation_in_string | — | `stub` |
 | 637 | Average of Levels in Binary Tree | Easy | Binary Tree BFS | 0637_average_of_levels_in_binary_tree | — | `stub` |
 | 704 | Binary Search | Easy | Binary Search | 0704_binary_search | — | `stub` |

@@ -18,7 +18,11 @@ using namespace std;
 class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
-        // TODO: implement
-        return 0;
+        int result = 0;
+        for (auto i : nums) {
+            result ^= i;
+        }
+
+        return result;
     }
 };
