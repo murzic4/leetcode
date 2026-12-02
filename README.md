@@ -245,7 +245,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 338 | Counting Bits | Easy | Bit Manipulation | 0338_counting_bits | — | `stub` |
 | 342 | [Power of Four](top_interview/0342_power_of_four/) | Easy | Bit Manipulation | 0342_power_of_four | Yadro | [solved](#) |
 | 347 | Top K Frequent Elements | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс | `stub` |
-| 371 | Sum of Two Integers | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | `stub` |
+| 371 | [Sum of Two Integers](top_interview/0371_sum_of_two_integers/) | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | [solved](#) |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
 | 392 | Is Subsequence | Easy | Two Pointers | 0392_is_subsequence | — | `stub` |
 | 399 | Evaluate Division | Medium | Graph | 0399_evaluate_division | — | `stub` |
