@@ -134,7 +134,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 46 | Permutations | Medium | Backtracking | 0046_permutations | Яндекс | `stub` |
 | 48 | Rotate Image | Medium | Matrix | 0048_rotate_image | — | `stub` |
 | 49 | Group Anagrams | Medium | Hashmap | 0049_group_anagrams | Яндекс | `stub` |
-| 50 | Pow(x, n) | Medium | Divide & Conquer | 0050_pow_x_n | Yadro | `stub` |
+| 50 | [Pow(x, n)](top_interview/0050_pow_x_n/) | Medium | Divide & Conquer | 0050_pow_x_n | Yadro | [solved](#) |
 | 52 | N-Queens II | Hard | Backtracking | 0052_n_queens_ii | — | `stub` |
 | 53 | Maximum Subarray | Medium | Kadane | 0053_maximum_subarray | Яндекс, Tinkoff | `stub` |
 | 54 | Spiral Matrix | Medium | Matrix | 0054_spiral_matrix | Яндекс | `stub` |
