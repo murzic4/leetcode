@@ -270,7 +270,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 876 | [Middle of the Linked List](top_interview/0876_middle_of_the_linked_list/) | Easy | Linked List | 0876_middle_of_the_linked_list | Yadro | [solved](#) |
 | 896 | Monotonic Array | Easy | Array/String | 0896_monotonic_array | Ozon | `stub` |
 | 909 | Snakes and Ladders | Medium | Graph BFS | 0909_snakes_and_ladders | — | `stub` |
-| 912 | Sort an Array | Medium | Divide & Conquer | 0912_sort_an_array | Yadro | `stub` |
+| 912 | [Sort an Array](top_interview/0912_sort_an_array/) | Medium | Divide & Conquer | 0912_sort_an_array | Yadro | [solved](#) |
 | 918 | Maximum Sum Circular Subarray | Medium | Kadane | 0918_maximum_sum_circular_subarray | — | `stub` |
 | 973 | K Closest Points to Origin | Medium | Hashmap | 0973_k_closest_points_to_origin | Яндекс | `stub` |
 | 977 | [Squares of a Sorted Array](top_interview/0977_squares_of_a_sorted_array/) | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro | [solved](#) |
