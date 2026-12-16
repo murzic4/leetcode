@@ -168,7 +168,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 35 | [Search Insert Position](top_interview/0035_search_insert_position/) | Easy | Binary Search | 0035_search_insert_position | Yadro | [solved](#) |
 | 36 | Valid Sudoku | Medium | Matrix | 0036_valid_sudoku | Яндекс | `stub` |
 | 39 | Combination Sum | Medium | Backtracking | 0039_combination_sum | Яндекс | `stub` |
-| 42 | Trapping Rain Water | Hard | Two Pointers | 0042_trapping_rain_water | Huawei | `stub` |
+| 42 | [Trapping Rain Water](top_interview/0042_trapping_rain_water/) | Hard | Two Pointers | 0042_trapping_rain_water | Huawei | [solved](#) |
 | 46 | Permutations | Medium | Backtracking | 0046_permutations | Яндекс | `stub` |
 | 48 | Rotate Image | Medium | Matrix | 0048_rotate_image | — | `stub` |
 | 49 | Group Anagrams | Medium | Hashmap | 0049_group_anagrams | Яндекс | `stub` |
