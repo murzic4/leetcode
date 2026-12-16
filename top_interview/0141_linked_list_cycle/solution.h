@@ -25,8 +25,28 @@ struct ListNode {
 
 class Solution {
 public:
-    bool hasCycle(ListNode* head) {
-        // TODO: implement
+    bool hasCycle(ListNode *head) {
+        ListNode *p1 = head;
+        ListNode *p2 = nullptr;
+
+        if (head) {
+            p2 = head->next;
+        }
+
+        while (p1 && p2) {
+            if (p1 == p2) {
+                return true;
+            }
+
+            p1 = p1->next;
+            if (p2->next && p2->next->next) {
+                p2 =  p2->next->next;
+            } else {
+                break;
+            }
+        }
+
         return false;
     }
+
 };

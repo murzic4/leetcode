@@ -227,7 +227,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 135 | Candy | Hard | Array/String | 0135_candy | — | `stub` |
 | 136 | Single Number | Easy | Bit Manipulation | 0136_single_number | Яндекс, Huawei | `stub` |
 | 139 | Word Break | Medium | DP | 0139_word_break | Яндекс | `stub` |
-| 141 | Linked List Cycle | Easy | Linked List | 0141_linked_list_cycle | Яндекс, Huawei | `stub` |
+| 141 | [Linked List Cycle](top_interview/0141_linked_list_cycle/) | Easy | Linked List | 0141_linked_list_cycle | Яндекс, Huawei | [solved](#) |
 | 143 | Reorder List | Medium | Linked List | 0143_reorder_list | — | `stub` |
 | 146 | LRU Cache | Medium | Linked List | 0146_lru_cache | Яндекс | `stub` |
 | 148 | Sort List | Medium | Divide & Conquer | 0148_sort_list | Яндекс | `stub` |
