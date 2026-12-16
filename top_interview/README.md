@@ -1,6 +1,24 @@
 # Top Interview Questions
 
-Curated top interview problems (Top Interview 150 / Blind 75) plus the most common algorithmic questions from top Russian IT companies.
+Curated top interview problems (Top Interview 150 / Blind 75) plus the most common algorithmic questions from top companies (Russian and global).
+
+## Huawei
+
+LeetCode problems tagged for Huawei. Huawei's own screening test (机试, the HJ series) lives in a separate block: [../huawei/](../huawei/).
+
+- [1. Two Sum](../0001_two_sum/)
+- [5. Longest Palindromic Substring](../0005_longest_palindromic_substring/)
+- [20. Valid Parentheses](../0020_valid_parentheses/)
+- [22. Generate Parentheses](./0022_generate_parentheses/)
+- [42. Trapping Rain Water](./0042_trapping_rain_water/)
+- [51. N-Queens](./0051_n_queens/)
+- [136. Single Number](./0136_single_number/)
+- [141. Linked List Cycle](./0141_linked_list_cycle/)
+- [200. Number of Islands](./0200_number_of_islands/)
+- [300. Longest Increasing Subsequence](./0300_longest_increasing_subsequence/)
+- [347. Top K Frequent Elements](./0347_top_k_frequent_elements/)
+- [1702. Maximum Binary String After Change](./1702_maximum_binary_string_after_change/)
+- [2617. Minimum Number of Visited Cells in a Grid](./2617_minimum_number_of_visited_cells_in_a_grid/)
 
 ## Ozon
 

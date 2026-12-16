@@ -18,7 +18,11 @@ leetcode/
 │   ├── 01_thread_safe_counter/
 │   ├── 02_producer_consumer/
 │   └── ...
-└── top_interview/             # top interview questions (big-tech + RU companies)
+├── huawei/                    # Huawei coding test (机试), HJ series
+│   ├── hj003_mings_random_numbers/
+│   ├── hj016_shopping_list/
+│   └── ...
+└── top_interview/             # top interview questions (big-tech + top companies)
     ├── 0026_remove_duplicates_from_sorted_array/
     ├── 0049_group_anagrams/
     └── ...
@@ -79,7 +83,7 @@ A separate block of exercises on C++17 concurrency. Each task is a self-containe
 folder under `parallel/` with the same layout (`problem.md`, `solution.h`, `test.cpp`,
 `Makefile`) but compiled with `-pthread`.
 
-Run them from the repo root with `make test` (runs both blocks), or individually:
+Run them from the repo root with `make test` (runs all blocks), or individually:
 
 ```bash
 cd parallel/01_thread_safe_counter
@@ -96,20 +100,53 @@ make test
 | 6 | 06_two_thread_alternate | Alternating output of two threads | `alternatePrint(...)` | `stub` |
 | 7 | 07_dining_philosophers | Dining philosophers | `DiningPhilosophers` | `stub` |
 
+## Huawei Coding Test (机试)
+
+Huawei's own coding screen — the **HJ series** (HJ1–HJ108) from Nowcoder. Unlike the
+LeetCode problems, these are ACM-style: the judge reads from stdin and writes to stdout.
+To keep them testable, each task is wrapped into a function: `input` is the whole stdin
+text and the returned string is the expected stdout text.
+
+```cpp
+string solve(const string& input)
+```
+
+Run them from the repo root with `make test`, or individually: `cd huawei/<folder> && make test`.
+
+| # | Folder | Task | Difficulty | Interface | Status |
+|---|--------|------|------------|-----------|--------|
+| 3 | hj003_mings_random_numbers | Ming's random numbers | Easy | `solve(input)` | `stub` |
+| 5 | hj005_base_conversion | Base conversion | Easy | `solve(input)` | `stub` |
+| 8 | hj008_merge_table_records | Merge table records | Easy | `solve(input)` | `stub` |
+| 16 | hj016_shopping_list | Shopping list | Medium | `solve(input)` | `stub` |
+| 20 | hj020_password_validation | Password validation | Medium | `solve(input)` | `stub` |
+| 24 | hj024_chorus | Chorus | Medium | `solve(input)` | `stub` |
+| 28 | hj028_prime_companion | Prime companion | Hard | `solve(input)` | `stub` |
+| 39 | hj039_same_subnet_ip | Same subnet | Medium | `solve(input)` | `stub` |
+| 43 | hj043_maze_problem | Maze problem | Medium | `solve(input)` | `stub` |
+| 44 | hj044_sudoku | Sudoku | Hard | `solve(input)` | `stub` |
+| 51 | hj051_kth_node_from_end | K-th node from the tail | Easy | `solve(input)` | `stub` |
+| 52 | hj052_edit_distance | Edit distance | Medium | `solve(input)` | `stub` |
+| 54 | hj054_expression_evaluation | Expression evaluation | Medium | `solve(input)` | `stub` |
+| 65 | hj065_longest_common_substring | Longest common substring | Medium | `solve(input)` | `stub` |
+| 71 | hj071_wildcard_matching | Wildcard matching | Medium | `solve(input)` | `stub` |
+| 77 | hj077_train_station | Train station | Medium | `solve(input)` | `stub` |
+| 108 | hj108_lcm | Least common multiple | Easy | `solve(input)` | `stub` |
+
 <!-- TOP_INTERVIEW_START -->
 ## Top Interview Questions
 
-Top algorithms asked by big-tech companies: LeetCode Top Interview 150 / Blind 75, extended with commonly asked problems from top Russian IT companies. Problems already solved at the repository root are linked (no duplicated code); everything else lives in `top_interview/<number>_<slug>/`.
+Top algorithms asked by big-tech companies: LeetCode Top Interview 150 / Blind 75, extended with commonly asked problems from top companies (Russian and global). Problems already solved at the repository root are linked (no duplicated code); everything else lives in `top_interview/<number>_<slug>/`.
 
 Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`). Run from the repo root with `make test`, or individually: `cd top_interview/<folder> && make test`.
 
-| # | Problem | Difficulty | Topic | Where | RU companies | Status |
+| # | Problem | Difficulty | Topic | Where | Companies | Status |
 |---|---------|-----------|-------|-------|--------------|--------|
-| 1 | [Two Sum](0001_two_sum/) | Easy | Array/String | 0001_two_sum | Яндекс, VK, Tinkoff | [solved](#) |
+| 1 | [Two Sum](0001_two_sum/) | Easy | Array/String | 0001_two_sum | Яндекс, VK, Tinkoff, Huawei | [solved](#) |
 | 2 | [Add Two Numbers](0002_add_two_numbers/) | Medium | Linked List | 0002_add_two_numbers | Яндекс | [solved](#) |
 | 3 | [Longest Substring Without Repeating Characters](0003_longest_substring_without_repeating_characters/) | Medium | Sliding Window | 0003_longest_substring_without_repeating_characters | Яндекс, Ozon | [solved](#) |
 | 4 | [Median of Two Sorted Arrays](0004_median_of_two_sorted_arrays/) | Hard | Array/String | 0004_median_of_two_sorted_arrays | Яндекс | [solved](#) |
-| 5 | [Longest Palindromic Substring](0005_longest_palindromic_substring/) | Medium | DP | 0005_longest_palindromic_substring | Яндекс, VK | [solved](#) |
+| 5 | [Longest Palindromic Substring](0005_longest_palindromic_substring/) | Medium | DP | 0005_longest_palindromic_substring | Яндекс, VK, Huawei | [solved](#) |
 | 6 | [Zigzag Conversion](0006_zigzag_conversion/) | Medium | Array/String | 0006_zigzag_conversion | — | [solved](#) |
 | 11 | [Container With Most Water](0011_container_with_most_water/) | Medium | Two Pointers | 0011_container_with_most_water | Яндекс | [solved](#) |
 | 12 | [Integer to Roman](0012_integer_to_roman/) | Medium | Array/String | 0012_integer_to_roman | — | [solved](#) |
@@ -118,9 +155,9 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 15 | [3Sum](0015_3sum/) | Medium | Two Pointers | 0015_3sum | Яндекс, Tinkoff | [solved](#) |
 | 17 | [Letter Combinations of a Phone Number](0017_letter_combinations_of_a_phone_number/) | Medium | Backtracking | 0017_letter_combinations_of_a_phone_number | Яндекс | [solved](#) |
 | 19 | [Remove Nth Node From End of List](0019_remove_nth_node_from_end_of_list/) | Medium | Linked List | 0019_remove_nth_node_from_end_of_list | Яндекс | [solved](#) |
-| 20 | [Valid Parentheses](0020_valid_parentheses/) | Easy | Stack | 0020_valid_parentheses | Яндекс, Tinkoff, VK | [solved](#) |
+| 20 | [Valid Parentheses](0020_valid_parentheses/) | Easy | Stack | 0020_valid_parentheses | Яндекс, Tinkoff, VK, Huawei | [solved](#) |
 | 21 | [Merge Two Sorted Lists](top_interview/0021_merge_two_sorted_lists/) | Easy | Linked List | 0021_merge_two_sorted_lists | Яндекс | [solved](#) |
-| 22 | [Generate Parentheses](top_interview/0022_generate_parentheses/) | Medium | Backtracking | 0022_generate_parentheses | Яндекс | [solved](#) |
+| 22 | [Generate Parentheses](top_interview/0022_generate_parentheses/) | Medium | Backtracking | 0022_generate_parentheses | Яндекс, Huawei | [solved](#) |
 | 23 | [Merge k Sorted Lists](top_interview/0023_merge_k_sorted_lists/) | Hard | Divide & Conquer | 0023_merge_k_sorted_lists | Яндекс | [solved](#) |
 | 25 | [Reverse Nodes in k-Group](top_interview/0025_reverse_nodes_in_k_group/) | Hard | Linked List | 0025_reverse_nodes_in_k_group | Яндекс | [solved](#) |
 | 26 | [Remove Duplicates from Sorted Array](top_interview/0026_remove_duplicates_from_sorted_array/) | Easy | Array/String | 0026_remove_duplicates_from_sorted_array | Яндекс | [solved](#) |
@@ -131,10 +168,12 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 35 | [Search Insert Position](top_interview/0035_search_insert_position/) | Easy | Binary Search | 0035_search_insert_position | Yadro | [solved](#) |
 | 36 | Valid Sudoku | Medium | Matrix | 0036_valid_sudoku | Яндекс | `stub` |
 | 39 | Combination Sum | Medium | Backtracking | 0039_combination_sum | Яндекс | `stub` |
+| 42 | Trapping Rain Water | Hard | Two Pointers | 0042_trapping_rain_water | Huawei | `stub` |
 | 46 | Permutations | Medium | Backtracking | 0046_permutations | Яндекс | `stub` |
 | 48 | Rotate Image | Medium | Matrix | 0048_rotate_image | — | `stub` |
 | 49 | Group Anagrams | Medium | Hashmap | 0049_group_anagrams | Яндекс | `stub` |
 | 50 | [Pow(x, n)](top_interview/0050_pow_x_n/) | Medium | Divide & Conquer | 0050_pow_x_n | Yadro | [solved](#) |
+| 51 | N-Queens | Hard | Backtracking | 0051_n_queens | Huawei | `stub` |
 | 52 | N-Queens II | Hard | Backtracking | 0052_n_queens_ii | — | `stub` |
 | 53 | Maximum Subarray | Medium | Kadane | 0053_maximum_subarray | Яндекс, Tinkoff | `stub` |
 | 54 | Spiral Matrix | Medium | Matrix | 0054_spiral_matrix | Яндекс | `stub` |
@@ -186,9 +225,9 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 130 | Surrounded Regions | Medium | Graph | 0130_surrounded_regions | — | `stub` |
 | 134 | Gas Station | Medium | Array/String | 0134_gas_station | Яндекс | `stub` |
 | 135 | Candy | Hard | Array/String | 0135_candy | — | `stub` |
-| 136 | Single Number | Easy | Bit Manipulation | 0136_single_number | Яндекс | `stub` |
+| 136 | Single Number | Easy | Bit Manipulation | 0136_single_number | Яндекс, Huawei | `stub` |
 | 139 | Word Break | Medium | DP | 0139_word_break | Яндекс | `stub` |
-| 141 | Linked List Cycle | Easy | Linked List | 0141_linked_list_cycle | Яндекс | `stub` |
+| 141 | Linked List Cycle | Easy | Linked List | 0141_linked_list_cycle | Яндекс, Huawei | `stub` |
 | 143 | Reorder List | Medium | Linked List | 0143_reorder_list | — | `stub` |
 | 146 | LRU Cache | Medium | Linked List | 0146_lru_cache | Яндекс | `stub` |
 | 148 | Sort List | Medium | Divide & Conquer | 0148_sort_list | Яндекс | `stub` |
@@ -207,7 +246,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 0191_number_of_1_bits | — | `stub` |
 | 198 | House Robber | Medium | Kadane | 0198_house_robber | Яндекс | `stub` |
 | 199 | Binary Tree Right Side View | Medium | Binary Tree BFS | 0199_binary_tree_right_side_view | Яндекс | `stub` |
-| 200 | Number of Islands | Medium | Graph | 0200_number_of_islands | Яндекс | `stub` |
+| 200 | Number of Islands | Medium | Graph | 0200_number_of_islands | Яндекс, Huawei | `stub` |
 | 202 | Happy Number | Easy | Hashmap | 0202_happy_number | — | `stub` |
 | 205 | Isomorphic Strings | Easy | Hashmap | 0205_isomorphic_strings | — | `stub` |
 | 206 | Reverse Linked List | Easy | Linked List | 0206_reverse_linked_list | Яндекс, Tinkoff | `stub` |
@@ -239,12 +278,12 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 283 | [Move Zeroes](top_interview/0283_move_zeroes/) | Easy | Two Pointers | 0283_move_zeroes | Yadro | [solved](#) |
 | 289 | Game of Life | Medium | Matrix | 0289_game_of_life | — | `stub` |
 | 290 | Word Pattern | Easy | Hashmap | 0290_word_pattern | — | `stub` |
-| 300 | Longest Increasing Subsequence | Medium | DP | 0300_longest_increasing_subsequence | Яндекс | `stub` |
+| 300 | Longest Increasing Subsequence | Medium | DP | 0300_longest_increasing_subsequence | Яндекс, Huawei | `stub` |
 | 309 | Best Time to Buy and Sell Stock with Cooldown | Medium | DP | 0309_best_time_to_buy_and_sell_stock_with_cooldown | — | `stub` |
 | 322 | Coin Change | Medium | DP | 0322_coin_change | Яндекс | `stub` |
 | 338 | Counting Bits | Easy | Bit Manipulation | 0338_counting_bits | — | `stub` |
 | 342 | [Power of Four](top_interview/0342_power_of_four/) | Easy | Bit Manipulation | 0342_power_of_four | Yadro | [solved](#) |
-| 347 | Top K Frequent Elements | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс | `stub` |
+| 347 | Top K Frequent Elements | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс, Huawei | `stub` |
 | 371 | [Sum of Two Integers](top_interview/0371_sum_of_two_integers/) | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | [solved](#) |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
 | 392 | Is Subsequence | Easy | Two Pointers | 0392_is_subsequence | — | `stub` |
@@ -276,5 +315,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 977 | [Squares of a Sorted Array](top_interview/0977_squares_of_a_sorted_array/) | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro | [solved](#) |
 | 1047 | [Remove All Adjacent Duplicates In String](top_interview/1047_remove_all_adjacent_duplicates_in_string/) | Easy | Stack | 1047_remove_all_adjacent_duplicates_in_string | Yadro | [solved](#) |
 | 1143 | Longest Common Subsequence | Medium | DP | 1143_longest_common_subsequence | — | `stub` |
+| 1702 | Maximum Binary String After Change | Medium | Array/String | 1702_maximum_binary_string_after_change | Huawei | `stub` |
+| 2617 | Minimum Number of Visited Cells in a Grid | Hard | DP | 2617_minimum_number_of_visited_cells_in_a_grid | Huawei | `stub` |
 
 <!-- TOP_INTERVIEW_END -->

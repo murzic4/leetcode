@@ -4,7 +4,7 @@ SHELL := /bin/bash
 
 test:
 	@passed=0; failed=0; results=""; \
-	for d in [0-9][0-9][0-9][0-9]_* parallel/*/ top_interview/*/; do \
+	for d in [0-9][0-9][0-9][0-9]_* parallel/*/ huawei/*/ top_interview/*/; do \
 		dir=$${d%/}; \
 		echo "=== $$dir ==="; \
 		if make --no-print-directory -C "$$dir" test; then \
@@ -22,4 +22,5 @@ test:
 clean:
 	@for d in [0-9][0-9][0-9][0-9]_*; do make --no-print-directory -C "$$d" clean; done; \
 	for d in parallel/*/; do make --no-print-directory -C "$$d" clean; done; \
+	for d in huawei/*/; do make --no-print-directory -C "$$d" clean; done; \
 	for d in top_interview/*/; do make --no-print-directory -C "$$d" clean; done
