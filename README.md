@@ -225,7 +225,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 130 | Surrounded Regions | Medium | Graph | 0130_surrounded_regions | — | `stub` |
 | 134 | Gas Station | Medium | Array/String | 0134_gas_station | Яндекс | `stub` |
 | 135 | Candy | Hard | Array/String | 0135_candy | — | `stub` |
-| 136 | Single Number | Easy | Bit Manipulation | 0136_single_number | Яндекс, Huawei | `stub` |
+| 136 | [Single Number](top_interview/0136_single_number/) | Easy | Bit Manipulation | 0136_single_number | Яндекс, Huawei | [solved](#) |
 | 139 | Word Break | Medium | DP | 0139_word_break | Яндекс | `stub` |
 | 141 | [Linked List Cycle](top_interview/0141_linked_list_cycle/) | Easy | Linked List | 0141_linked_list_cycle | Яндекс, Huawei | [solved](#) |
 | 143 | Reorder List | Medium | Linked List | 0143_reorder_list | — | `stub` |

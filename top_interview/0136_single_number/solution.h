@@ -18,7 +18,11 @@ using namespace std;
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        // TODO: implement
-        return 0;
+        int result = 0;
+        for (const auto x : nums) {
+            result ^= x;
+        }
+
+        return result;
     }
 };
