@@ -22,11 +22,33 @@ LeetCode problems tagged for Huawei. Huawei's own screening test (机试, the HJ
 
 ## Ozon
 
+LeetCode company tag plus commonly asked problems from public Ozon interview write-ups.
+
+- [1. Two Sum](../0001_two_sum/)
 - [3. Longest Substring Without Repeating Characters](../0003_longest_substring_without_repeating_characters/)
+- [20. Valid Parentheses](../0020_valid_parentheses/)
+- [56. Merge Intervals](./0056_merge_intervals/)
+- [66. Plus One](./0066_plus_one/)
+- [121. Best Time to Buy and Sell Stock](./0121_best_time_to_buy_and_sell_stock/)
+- [155. Min Stack](./0155_min_stack/)
+- [200. Number of Islands](./0200_number_of_islands/)
 - [228. Summary Ranges](./0228_summary_ranges/)
 - [231. Power of Two](./0231_power_of_two/)
+- [242. Valid Anagram](./0242_valid_anagram/)
 - [274. H-Index](./0274_h_index/)
+- [344. Reverse String](./0344_reverse_string/)
+- [349. Intersection of Two Arrays](./0349_intersection_of_two_arrays/)
+- [350. Intersection of Two Arrays II](./0350_intersection_of_two_arrays_ii/)
+- [387. First Unique Character in a String](./0387_first_unique_character_in_a_string/)
+- [394. Decode String](./0394_decode_string/)
+- [443. String Compression](./0443_string_compression/)
+- [496. Next Greater Element I](./0496_next_greater_element_i/)
+- [547. Number of Provinces](./0547_number_of_provinces/)
+- [692. Top K Frequent Words](./0692_top_k_frequent_words/)
+- [695. Max Area of Island](./0695_max_area_of_island/)
+- [844. Backspace String Compare](./0844_backspace_string_compare/)
 - [896. Monotonic Array](./0896_monotonic_array/)
+- [977. Squares of a Sorted Array](./0977_squares_of_a_sorted_array/)
 
 ## Tinkoff
 

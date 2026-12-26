@@ -142,7 +142,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 
 | # | Problem | Difficulty | Topic | Where | Companies | Status |
 |---|---------|-----------|-------|-------|--------------|--------|
-| 1 | [Two Sum](0001_two_sum/) | Easy | Array/String | 0001_two_sum | Яндекс, VK, Tinkoff, Huawei | [solved](#) |
+| 1 | [Two Sum](0001_two_sum/) | Easy | Array/String | 0001_two_sum | Яндекс, VK, Tinkoff, Huawei, Ozon | [solved](#) |
 | 2 | [Add Two Numbers](0002_add_two_numbers/) | Medium | Linked List | 0002_add_two_numbers | Яндекс | [solved](#) |
 | 3 | [Longest Substring Without Repeating Characters](0003_longest_substring_without_repeating_characters/) | Medium | Sliding Window | 0003_longest_substring_without_repeating_characters | Яндекс, Ozon | [solved](#) |
 | 4 | [Median of Two Sorted Arrays](0004_median_of_two_sorted_arrays/) | Hard | Array/String | 0004_median_of_two_sorted_arrays | Яндекс | [solved](#) |
@@ -155,7 +155,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 15 | [3Sum](0015_3sum/) | Medium | Two Pointers | 0015_3sum | Яндекс, Tinkoff | [solved](#) |
 | 17 | [Letter Combinations of a Phone Number](0017_letter_combinations_of_a_phone_number/) | Medium | Backtracking | 0017_letter_combinations_of_a_phone_number | Яндекс | [solved](#) |
 | 19 | [Remove Nth Node From End of List](0019_remove_nth_node_from_end_of_list/) | Medium | Linked List | 0019_remove_nth_node_from_end_of_list | Яндекс | [solved](#) |
-| 20 | [Valid Parentheses](0020_valid_parentheses/) | Easy | Stack | 0020_valid_parentheses | Яндекс, Tinkoff, VK, Huawei | [solved](#) |
+| 20 | [Valid Parentheses](0020_valid_parentheses/) | Easy | Stack | 0020_valid_parentheses | Яндекс, Tinkoff, VK, Huawei, Ozon | [solved](#) |
 | 21 | [Merge Two Sorted Lists](top_interview/0021_merge_two_sorted_lists/) | Easy | Linked List | 0021_merge_two_sorted_lists | Яндекс | [solved](#) |
 | 22 | [Generate Parentheses](top_interview/0022_generate_parentheses/) | Medium | Backtracking | 0022_generate_parentheses | Яндекс, Huawei | [solved](#) |
 | 23 | [Merge k Sorted Lists](top_interview/0023_merge_k_sorted_lists/) | Hard | Divide & Conquer | 0023_merge_k_sorted_lists | Яндекс | [solved](#) |
@@ -178,13 +178,14 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 53 | Maximum Subarray | Medium | Kadane | 0053_maximum_subarray | Яндекс, Tinkoff | `stub` |
 | 54 | Spiral Matrix | Medium | Matrix | 0054_spiral_matrix | Яндекс | `stub` |
 | 55 | Jump Game | Medium | Array/String | 0055_jump_game | Яндекс | `stub` |
-| 56 | Merge Intervals | Medium | Intervals | 0056_merge_intervals | Яндекс | `stub` |
+| 56 | Merge Intervals | Medium | Intervals | 0056_merge_intervals | Яндекс, Ozon | `stub` |
 | 57 | Insert Interval | Medium | Intervals | 0057_insert_interval | Яндекс | `stub` |
 | 58 | Length of Last Word | Easy | Array/String | 0058_length_of_last_word | — | `stub` |
 | 61 | Rotate List | Medium | Linked List | 0061_rotate_list | — | `stub` |
 | 62 | Unique Paths | Medium | DP | 0062_unique_paths | Яндекс | `stub` |
 | 63 | Unique Paths II | Medium | DP | 0063_unique_paths_ii | — | `stub` |
 | 64 | Minimum Path Sum | Medium | DP | 0064_minimum_path_sum | Яндекс | `stub` |
+| 66 | Plus One | Easy | Array/String | 0066_plus_one | Ozon | `stub` |
 | 67 | [Add Binary](top_interview/0067_add_binary/) | Easy | Array/String | 0067_add_binary | Yadro | [solved](#) |
 | 69 | [Sqrt(x)](top_interview/0069_sqrt_x/) | Easy | Binary Search | 0069_sqrt_x | Yadro | [solved](#) |
 | 70 | Climbing Stairs | Easy | DP | 0070_climbing_stairs | Яндекс | `stub` |
@@ -215,7 +216,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 112 | Path Sum | Easy | Binary Tree | 0112_path_sum | — | `stub` |
 | 114 | Flatten Binary Tree to Linked List | Medium | Binary Tree | 0114_flatten_binary_tree_to_linked_list | — | `stub` |
 | 120 | Triangle | Medium | DP | 0120_triangle | — | `stub` |
-| 121 | Best Time to Buy and Sell Stock | Easy | Array/String | 0121_best_time_to_buy_and_sell_stock | Яндекс, Tinkoff | `stub` |
+| 121 | Best Time to Buy and Sell Stock | Easy | Array/String | 0121_best_time_to_buy_and_sell_stock | Яндекс, Tinkoff, Ozon | `stub` |
 | 122 | Best Time to Buy and Sell Stock II | Medium | Array/String | 0122_best_time_to_buy_and_sell_stock_ii | Яндекс | `stub` |
 | 124 | Binary Tree Maximum Path Sum | Hard | Binary Tree | 0124_binary_tree_maximum_path_sum | Яндекс | `stub` |
 | 125 | Valid Palindrome | Easy | Two Pointers | 0125_valid_palindrome | Яндекс | `stub` |
@@ -235,7 +236,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 151 | Reverse Words in a String | Medium | Array/String | 0151_reverse_words_in_a_string | Яндекс | `stub` |
 | 152 | Maximum Product Subarray | Medium | DP | 0152_maximum_product_subarray | Яндекс | `stub` |
 | 153 | Find Minimum in Rotated Sorted Array | Medium | Binary Search | 0153_find_minimum_in_rotated_sorted_array | — | `stub` |
-| 155 | Min Stack | Medium | Stack | 0155_min_stack | Яндекс | `stub` |
+| 155 | Min Stack | Medium | Stack | 0155_min_stack | Яндекс, Ozon | `stub` |
 | 167 | Two Sum II - Input Array Is Sorted | Medium | Two Pointers | 0167_two_sum_ii_input_array_is_sorted | Яндекс | `stub` |
 | 169 | Majority Element | Easy | Array/String | 0169_majority_element | Яндекс, VK | `stub` |
 | 173 | Binary Search Tree Iterator | Medium | BST | 0173_binary_search_tree_iterator | — | `stub` |
@@ -246,7 +247,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 191 | Number of 1 Bits | Easy | Bit Manipulation | 0191_number_of_1_bits | — | `stub` |
 | 198 | House Robber | Medium | Kadane | 0198_house_robber | Яндекс | `stub` |
 | 199 | Binary Tree Right Side View | Medium | Binary Tree BFS | 0199_binary_tree_right_side_view | Яндекс | `stub` |
-| 200 | Number of Islands | Medium | Graph | 0200_number_of_islands | Яндекс, Huawei | `stub` |
+| 200 | Number of Islands | Medium | Graph | 0200_number_of_islands | Яндекс, Huawei, Ozon | `stub` |
 | 202 | Happy Number | Easy | Hashmap | 0202_happy_number | — | `stub` |
 | 205 | Isomorphic Strings | Easy | Hashmap | 0205_isomorphic_strings | — | `stub` |
 | 206 | Reverse Linked List | Easy | Linked List | 0206_reverse_linked_list | Яндекс, Tinkoff | `stub` |
@@ -272,7 +273,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 236 | Lowest Common Ancestor of a Binary Tree | Medium | Binary Tree | 0236_lowest_common_ancestor_of_a_binary_tree | Яндекс | `stub` |
 | 238 | Product of Array Except Self | Medium | Array/String | 0238_product_of_array_except_self | Яндекс | `stub` |
 | 239 | Sliding Window Maximum | Hard | Sliding Window | 0239_sliding_window_maximum | Яндекс | `stub` |
-| 242 | Valid Anagram | Easy | Hashmap | 0242_valid_anagram | Яндекс | `stub` |
+| 242 | Valid Anagram | Easy | Hashmap | 0242_valid_anagram | Яндекс, Ozon | `stub` |
 | 268 | Missing Number | Easy | Bit Manipulation | 0268_missing_number | — | `stub` |
 | 274 | H-Index | Medium | Array/String | 0274_h_index | Ozon | `stub` |
 | 283 | [Move Zeroes](top_interview/0283_move_zeroes/) | Easy | Two Pointers | 0283_move_zeroes | Yadro | [solved](#) |
@@ -283,27 +284,38 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 322 | Coin Change | Medium | DP | 0322_coin_change | Яндекс | `stub` |
 | 338 | Counting Bits | Easy | Bit Manipulation | 0338_counting_bits | — | `stub` |
 | 342 | [Power of Four](top_interview/0342_power_of_four/) | Easy | Bit Manipulation | 0342_power_of_four | Yadro | [solved](#) |
+| 344 | Reverse String | Easy | Two Pointers | 0344_reverse_string | Ozon | `stub` |
 | 347 | [Top K Frequent Elements](top_interview/0347_top_k_frequent_elements/) | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс, Huawei | [solved](#) |
+| 349 | Intersection of Two Arrays | Easy | Hashmap | 0349_intersection_of_two_arrays | Ozon | `stub` |
+| 350 | Intersection of Two Arrays II | Easy | Hashmap | 0350_intersection_of_two_arrays_ii | Ozon | `stub` |
 | 371 | [Sum of Two Integers](top_interview/0371_sum_of_two_integers/) | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | [solved](#) |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
+| 387 | First Unique Character in a String | Easy | Hashmap | 0387_first_unique_character_in_a_string | Ozon | `stub` |
 | 392 | Is Subsequence | Easy | Two Pointers | 0392_is_subsequence | — | `stub` |
+| 394 | Decode String | Medium | Stack | 0394_decode_string | Ozon | `stub` |
 | 399 | Evaluate Division | Medium | Graph | 0399_evaluate_division | — | `stub` |
 | 415 | [Add Strings](top_interview/0415_add_strings/) | Easy | Array/String | 0415_add_strings | Yadro | [solved](#) |
 | 416 | Partition Equal Subset Sum | Medium | DP | 0416_partition_equal_subset_sum | Яндекс | `stub` |
 | 424 | Longest Repeating Character Replacement | Medium | Sliding Window | 0424_longest_repeating_character_replacement | — | `stub` |
 | 433 | Minimum Genetic Mutation | Medium | Graph BFS | 0433_minimum_genetic_mutation | — | `stub` |
+| 443 | String Compression | Medium | Two Pointers | 0443_string_compression | Ozon | `stub` |
 | 452 | Minimum Number of Arrows to Burst Balloons | Medium | Intervals | 0452_minimum_number_of_arrows_to_burst_balloons | Яндекс | `stub` |
 | 461 | [Hamming Distance](top_interview/0461_hamming_distance/) | Easy | Bit Manipulation | 0461_hamming_distance | Yadro | [solved](#) |
 | 476 | [Number Complement](top_interview/0476_number_complement/) | Easy | Bit Manipulation | 0476_number_complement | Yadro | [solved](#) |
+| 496 | Next Greater Element I | Easy | Stack | 0496_next_greater_element_i | Ozon | `stub` |
 | 513 | Find Bottom Left Tree Value | Medium | Binary Tree BFS | 0513_find_bottom_left_tree_value | — | `stub` |
 | 518 | Coin Change II | Medium | DP | 0518_coin_change_ii | — | `stub` |
 | 530 | Minimum Absolute Difference in BST | Easy | BST | 0530_minimum_absolute_difference_in_bst | — | `stub` |
 | 540 | [Single Element in a Sorted Array](top_interview/0540_single_element_in_a_sorted_array/) | Medium | Binary Search | 0540_single_element_in_a_sorted_array | Yadro | [solved](#) |
+| 547 | Number of Provinces | Medium | Graph | 0547_number_of_provinces | Ozon | `stub` |
 | 567 | Permutation in String | Medium | Sliding Window | 0567_permutation_in_string | — | `stub` |
 | 637 | Average of Levels in Binary Tree | Easy | Binary Tree BFS | 0637_average_of_levels_in_binary_tree | — | `stub` |
+| 692 | Top K Frequent Words | Medium | Hashmap | 0692_top_k_frequent_words | Ozon | `stub` |
+| 695 | Max Area of Island | Medium | Graph | 0695_max_area_of_island | Ozon | `stub` |
 | 704 | Binary Search | Easy | Binary Search | 0704_binary_search | — | `stub` |
 | 739 | Daily Temperatures | Medium | Stack | 0739_daily_temperatures | Яндекс | `stub` |
 | 746 | Min Cost Climbing Stairs | Easy | DP | 0746_min_cost_climbing_stairs | — | `stub` |
+| 844 | Backspace String Compare | Easy | Stack | 0844_backspace_string_compare | Ozon | `stub` |
 | 849 | Maximize Distance to Closest Person | Medium | Array/String | 0849_maximize_distance_to_closest_person | VK | `stub` |
 | 875 | Koko Eating Bananas | Medium | Binary Search | 0875_koko_eating_bananas | Яндекс | `stub` |
 | 876 | [Middle of the Linked List](top_interview/0876_middle_of_the_linked_list/) | Easy | Linked List | 0876_middle_of_the_linked_list | Yadro | [solved](#) |
@@ -312,7 +324,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 912 | [Sort an Array](top_interview/0912_sort_an_array/) | Medium | Divide & Conquer | 0912_sort_an_array | Yadro | [solved](#) |
 | 918 | Maximum Sum Circular Subarray | Medium | Kadane | 0918_maximum_sum_circular_subarray | — | `stub` |
 | 973 | K Closest Points to Origin | Medium | Hashmap | 0973_k_closest_points_to_origin | Яндекс | `stub` |
-| 977 | [Squares of a Sorted Array](top_interview/0977_squares_of_a_sorted_array/) | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro | [solved](#) |
+| 977 | [Squares of a Sorted Array](top_interview/0977_squares_of_a_sorted_array/) | Easy | Two Pointers | 0977_squares_of_a_sorted_array | Yadro, Ozon | [solved](#) |
 | 1047 | [Remove All Adjacent Duplicates In String](top_interview/1047_remove_all_adjacent_duplicates_in_string/) | Easy | Stack | 1047_remove_all_adjacent_duplicates_in_string | Yadro | [solved](#) |
 | 1143 | Longest Common Subsequence | Medium | DP | 1143_longest_common_subsequence | — | `stub` |
 | 1702 | Maximum Binary String After Change | Medium | Array/String | 1702_maximum_binary_string_after_change | Huawei | `stub` |
