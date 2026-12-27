@@ -273,7 +273,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 236 | Lowest Common Ancestor of a Binary Tree | Medium | Binary Tree | 0236_lowest_common_ancestor_of_a_binary_tree | Яндекс | `stub` |
 | 238 | Product of Array Except Self | Medium | Array/String | 0238_product_of_array_except_self | Яндекс | `stub` |
 | 239 | Sliding Window Maximum | Hard | Sliding Window | 0239_sliding_window_maximum | Яндекс | `stub` |
-| 242 | Valid Anagram | Easy | Hashmap | 0242_valid_anagram | Яндекс, Ozon | `stub` |
+| 242 | [Valid Anagram](top_interview/0242_valid_anagram/) | Easy | Hashmap | 0242_valid_anagram | Яндекс, Ozon | [solved](#) |
 | 268 | Missing Number | Easy | Bit Manipulation | 0268_missing_number | — | `stub` |
 | 274 | H-Index | Medium | Array/String | 0274_h_index | Ozon | `stub` |
 | 283 | [Move Zeroes](top_interview/0283_move_zeroes/) | Easy | Two Pointers | 0283_move_zeroes | Yadro | [solved](#) |
