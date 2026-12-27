@@ -290,7 +290,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 350 | [Intersection of Two Arrays II](top_interview/0350_intersection_of_two_arrays_ii/) | Easy | Hashmap | 0350_intersection_of_two_arrays_ii | Ozon | [solved](#) |
 | 371 | [Sum of Two Integers](top_interview/0371_sum_of_two_integers/) | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | [solved](#) |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
-| 387 | First Unique Character in a String | Easy | Hashmap | 0387_first_unique_character_in_a_string | Ozon | `stub` |
+| 387 | [First Unique Character in a String](top_interview/0387_first_unique_character_in_a_string/) | Easy | Hashmap | 0387_first_unique_character_in_a_string | Ozon | [solved](#) |
 | 392 | Is Subsequence | Easy | Two Pointers | 0392_is_subsequence | — | `stub` |
 | 394 | Decode String | Medium | Stack | 0394_decode_string | Ozon | `stub` |
 | 399 | Evaluate Division | Medium | Graph | 0399_evaluate_division | — | `stub` |

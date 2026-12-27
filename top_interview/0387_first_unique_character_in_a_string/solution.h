@@ -17,8 +17,19 @@ using namespace std;
 
 class Solution {
 public:
-    int firstUniqChar(string s) {
-        // TODO: implement
+    int firstUniqChar(const string& s) {
+        int freq[256] = {0};
+
+        for (auto c : s) {
+            freq[c]++;
+        }
+
+        for (auto i = 0; i < s.size(); i++) {
+            if (freq[s[i]] == 1) {
+                return i;
+            }
+        }
+
         return -1;
     }
 };
