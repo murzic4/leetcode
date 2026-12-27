@@ -265,7 +265,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 222 | Count Complete Tree Nodes | Easy | Binary Tree | 0222_count_complete_tree_nodes | — | `stub` |
 | 224 | Basic Calculator | Hard | Stack | 0224_basic_calculator | — | `stub` |
 | 226 | Invert Binary Tree | Easy | Binary Tree | 0226_invert_binary_tree | Яндекс | `stub` |
-| 228 | Summary Ranges | Easy | Intervals | 0228_summary_ranges | VK, Ozon | `stub` |
+| 228 | [Summary Ranges](top_interview/0228_summary_ranges/) | Easy | Intervals | 0228_summary_ranges | VK, Ozon | [solved](#) |
 | 230 | Kth Smallest Element in a BST | Medium | BST | 0230_kth_smallest_element_in_a_bst | Яндекс | `stub` |
 | 231 | Power of Two | Easy | Bit Manipulation | 0231_power_of_two | Ozon | `stub` |
 | 234 | [Palindrome Linked List](top_interview/0234_palindrome_linked_list/) | Easy | Linked List | 0234_palindrome_linked_list | Yadro | [solved](#) |
