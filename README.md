@@ -185,7 +185,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 62 | Unique Paths | Medium | DP | 0062_unique_paths | Яндекс | `stub` |
 | 63 | Unique Paths II | Medium | DP | 0063_unique_paths_ii | — | `stub` |
 | 64 | Minimum Path Sum | Medium | DP | 0064_minimum_path_sum | Яндекс | `stub` |
-| 66 | Plus One | Easy | Array/String | 0066_plus_one | Ozon | `stub` |
+| 66 | [Plus One](top_interview/0066_plus_one/) | Easy | Array/String | 0066_plus_one | Ozon | [solved](#) |
 | 67 | [Add Binary](top_interview/0067_add_binary/) | Easy | Array/String | 0067_add_binary | Yadro | [solved](#) |
 | 69 | [Sqrt(x)](top_interview/0069_sqrt_x/) | Easy | Binary Search | 0069_sqrt_x | Yadro | [solved](#) |
 | 70 | Climbing Stairs | Easy | DP | 0070_climbing_stairs | Яндекс | `stub` |

@@ -18,7 +18,24 @@ using namespace std;
 class Solution {
 public:
     vector<int> plusOne(vector<int>& digits) {
-        // TODO: implement
-        return {};
+        auto rit = digits.rbegin();
+        int carry = 1;
+
+        while (rit != digits.rend()) {
+            int result = *rit + carry;
+            carry = result > 9 ? 1 : 0;
+            *rit = result % 10;
+            if (!carry) {
+                break;
+            }
+
+            rit++;
+        }
+
+        if (carry) {
+            digits.insert(digits.begin(), 1);
+        }
+
+        return digits;
     }
 };
