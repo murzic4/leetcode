@@ -315,7 +315,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 704 | Binary Search | Easy | Binary Search | 0704_binary_search | — | `stub` |
 | 739 | Daily Temperatures | Medium | Stack | 0739_daily_temperatures | Яндекс | `stub` |
 | 746 | Min Cost Climbing Stairs | Easy | DP | 0746_min_cost_climbing_stairs | — | `stub` |
-| 844 | Backspace String Compare | Easy | Stack | 0844_backspace_string_compare | Ozon | `stub` |
+| 844 | [Backspace String Compare](top_interview/0844_backspace_string_compare/) | Easy | Stack | 0844_backspace_string_compare | Ozon | [solved](#) |
 | 849 | Maximize Distance to Closest Person | Medium | Array/String | 0849_maximize_distance_to_closest_person | VK | `stub` |
 | 875 | Koko Eating Bananas | Medium | Binary Search | 0875_koko_eating_bananas | Яндекс | `stub` |
 | 876 | [Middle of the Linked List](top_interview/0876_middle_of_the_linked_list/) | Easy | Linked List | 0876_middle_of_the_linked_list | Yadro | [solved](#) |
