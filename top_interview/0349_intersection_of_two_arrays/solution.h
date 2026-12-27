@@ -17,8 +17,18 @@ using namespace std;
 
 class Solution {
 public:
-    vector<int> intersection(vector<int>& nums1, vector<int>& nums2) {
-        // TODO: implement
-        return {};
+    vector<int> intersection(const vector<int>& nums1, const vector<int>& nums2) {
+        std::vector<int> result;
+        std::unordered_set<int> nums1_set(nums1.begin(), nums1.end());
+        std::unordered_set<int> res;
+
+        for (const auto val : nums2) {
+            auto find_it = nums1_set.find(val);
+            if (find_it != nums1_set.end()) {
+                res.insert(val);
+            }
+        }
+
+        return std::vector<int>(res.begin(), res.end());
     }
 };
