@@ -267,7 +267,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 226 | Invert Binary Tree | Easy | Binary Tree | 0226_invert_binary_tree | Яндекс | `stub` |
 | 228 | [Summary Ranges](top_interview/0228_summary_ranges/) | Easy | Intervals | 0228_summary_ranges | VK, Ozon | [solved](#) |
 | 230 | Kth Smallest Element in a BST | Medium | BST | 0230_kth_smallest_element_in_a_bst | Яндекс | `stub` |
-| 231 | Power of Two | Easy | Bit Manipulation | 0231_power_of_two | Ozon | `stub` |
+| 231 | [Power of Two](top_interview/0231_power_of_two/) | Easy | Bit Manipulation | 0231_power_of_two | Ozon | [solved](#) |
 | 234 | [Palindrome Linked List](top_interview/0234_palindrome_linked_list/) | Easy | Linked List | 0234_palindrome_linked_list | Yadro | [solved](#) |
 | 235 | Lowest Common Ancestor of a Binary Search Tree | Easy | BST | 0235_lowest_common_ancestor_of_a_binary_search_tree | — | `stub` |
 | 236 | Lowest Common Ancestor of a Binary Tree | Medium | Binary Tree | 0236_lowest_common_ancestor_of_a_binary_tree | Яндекс | `stub` |

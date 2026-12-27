@@ -18,7 +18,6 @@ using namespace std;
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
-        // TODO: implement
-        return false;
+          return n > 0 && (n & (n - 1)) == 0;;
     }
 };
