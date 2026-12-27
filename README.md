@@ -284,7 +284,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 322 | Coin Change | Medium | DP | 0322_coin_change | Яндекс | `stub` |
 | 338 | Counting Bits | Easy | Bit Manipulation | 0338_counting_bits | — | `stub` |
 | 342 | [Power of Four](top_interview/0342_power_of_four/) | Easy | Bit Manipulation | 0342_power_of_four | Yadro | [solved](#) |
-| 344 | Reverse String | Easy | Two Pointers | 0344_reverse_string | Ozon | `stub` |
+| 344 | [Reverse String](top_interview/0344_reverse_string/) | Easy | Two Pointers | 0344_reverse_string | Ozon | [solved](#) |
 | 347 | [Top K Frequent Elements](top_interview/0347_top_k_frequent_elements/) | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс, Huawei | [solved](#) |
 | 349 | Intersection of Two Arrays | Easy | Hashmap | 0349_intersection_of_two_arrays | Ozon | `stub` |
 | 350 | Intersection of Two Arrays II | Easy | Hashmap | 0350_intersection_of_two_arrays_ii | Ozon | `stub` |
