@@ -287,7 +287,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 344 | [Reverse String](top_interview/0344_reverse_string/) | Easy | Two Pointers | 0344_reverse_string | Ozon | [solved](#) |
 | 347 | [Top K Frequent Elements](top_interview/0347_top_k_frequent_elements/) | Medium | Hashmap | 0347_top_k_frequent_elements | Яндекс, Huawei | [solved](#) |
 | 349 | [Intersection of Two Arrays](top_interview/0349_intersection_of_two_arrays/) | Easy | Hashmap | 0349_intersection_of_two_arrays | Ozon | [solved](#) |
-| 350 | Intersection of Two Arrays II | Easy | Hashmap | 0350_intersection_of_two_arrays_ii | Ozon | `stub` |
+| 350 | [Intersection of Two Arrays II](top_interview/0350_intersection_of_two_arrays_ii/) | Easy | Hashmap | 0350_intersection_of_two_arrays_ii | Ozon | [solved](#) |
 | 371 | [Sum of Two Integers](top_interview/0371_sum_of_two_integers/) | Medium | Bit Manipulation | 0371_sum_of_two_integers | Yadro | [solved](#) |
 | 383 | Ransom Note | Easy | Hashmap | 0383_ransom_note | — | `stub` |
 | 387 | First Unique Character in a String | Easy | Hashmap | 0387_first_unique_character_in_a_string | Ozon | `stub` |
