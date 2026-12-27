@@ -17,8 +17,21 @@ using namespace std;
 
 class Solution {
 public:
-    int maxProfit(vector<int>& prices) {
-        // TODO: implement
-        return 0;
+    int maxProfit(const vector<int>& prices) {
+        int min_price = prices[0];
+        int max_profit = 0;
+        size_t size = prices.size();
+
+
+        for (size_t i = 1; i < size; i++) {
+            if (min_price > prices[i]) {
+                min_price = prices[i];
+            } else {
+                int profit = prices[i] - min_price;
+                max_profit = std::max(profit, max_profit);
+            }
+        }
+
+        return max_profit;
     }
 };

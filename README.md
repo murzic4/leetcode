@@ -216,7 +216,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 112 | Path Sum | Easy | Binary Tree | 0112_path_sum | — | `stub` |
 | 114 | Flatten Binary Tree to Linked List | Medium | Binary Tree | 0114_flatten_binary_tree_to_linked_list | — | `stub` |
 | 120 | Triangle | Medium | DP | 0120_triangle | — | `stub` |
-| 121 | Best Time to Buy and Sell Stock | Easy | Array/String | 0121_best_time_to_buy_and_sell_stock | Яндекс, Tinkoff, Ozon | `stub` |
+| 121 | [Best Time to Buy and Sell Stock](top_interview/0121_best_time_to_buy_and_sell_stock/) | Easy | Array/String | 0121_best_time_to_buy_and_sell_stock | Яндекс, Tinkoff, Ozon | [solved](#) |
 | 122 | Best Time to Buy and Sell Stock II | Medium | Array/String | 0122_best_time_to_buy_and_sell_stock_ii | Яндекс | `stub` |
 | 124 | Binary Tree Maximum Path Sum | Hard | Binary Tree | 0124_binary_tree_maximum_path_sum | Яндекс | `stub` |
 | 125 | Valid Palindrome | Easy | Two Pointers | 0125_valid_palindrome | Яндекс | `stub` |
