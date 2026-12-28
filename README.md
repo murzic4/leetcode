@@ -178,7 +178,7 @@ Each task is self-contained (`problem.md`, `solution.h`, `test.cpp`, `Makefile`)
 | 53 | Maximum Subarray | Medium | Kadane | 0053_maximum_subarray | Яндекс, Tinkoff | `stub` |
 | 54 | Spiral Matrix | Medium | Matrix | 0054_spiral_matrix | Яндекс | `stub` |
 | 55 | Jump Game | Medium | Array/String | 0055_jump_game | Яндекс | `stub` |
-| 56 | Merge Intervals | Medium | Intervals | 0056_merge_intervals | Яндекс, Ozon | `stub` |
+| 56 | [Merge Intervals](top_interview/0056_merge_intervals/) | Medium | Intervals | 0056_merge_intervals | Яндекс, Ozon | [solved](#) |
 | 57 | Insert Interval | Medium | Intervals | 0057_insert_interval | Яндекс | `stub` |
 | 58 | Length of Last Word | Easy | Array/String | 0058_length_of_last_word | — | `stub` |
 | 61 | Rotate List | Medium | Linked List | 0061_rotate_list | — | `stub` |
